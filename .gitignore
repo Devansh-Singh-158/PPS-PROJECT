@@ -1,0 +1,7 @@
+# Compiled C binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.dSYM/
+warehouse_picking
